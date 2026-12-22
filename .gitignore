@@ -1,0 +1,9 @@
+@"
+*.exe
+*.dll
+*.so
+*.dylib
+vendor/
+.env
+tmp/
+"@ | Out-File -Encoding utf8 .gitignore
